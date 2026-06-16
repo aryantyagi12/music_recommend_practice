@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+.venv/
+__pycache__/
+
+# IDE / OS files
+.vscode/
+.idea/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
